@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T03:41:06.775Z",
+  "updatedAt": "2026-12-04T03:41:36.744Z",
   "problems": [
     {
       "frontendId": "11",
@@ -184,6 +184,26 @@
           "path": "0169-majority-element/0169-majority-element.java",
           "sha": "683e4358acdd823eb96b4a2b918516733837900c",
           "lastSyncedAt": "2026-12-04T03:36:39.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "0189-rotate-array/0189-rotate-array.java",
+          "sha": "eae77de2695fe1057b9e44f8e1cbf8b7d25fb69a",
+          "lastSyncedAt": "2026-12-04T03:41:36.744Z"
         }
       ]
     },
