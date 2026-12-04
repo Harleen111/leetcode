@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T03:47:14.879Z",
+  "updatedAt": "2026-12-04T03:47:42.163Z",
   "problems": [
     {
       "frontendId": "189",
@@ -83,7 +83,7 @@
           "filename": "2469-convert-the-temperature.cpp",
           "path": "2469-convert-the-temperature/2469-convert-the-temperature.cpp",
           "sha": "beeff7506d53fc3e06f3e746e257c5f43a2e6a14",
-          "lastSyncedAt": "2026-12-04T03:42:16.072Z"
+          "lastSyncedAt": "2026-12-04T03:47:42.163Z"
         }
       ]
     },
