@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T03:46:53.592Z",
+  "updatedAt": "2026-12-04T03:47:14.879Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0189-rotate-array.java",
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "eae77de2695fe1057b9e44f8e1cbf8b7d25fb69a",
-          "lastSyncedAt": "2026-12-04T03:41:36.744Z"
+          "lastSyncedAt": "2026-12-04T03:47:14.879Z"
         }
       ]
     },
