@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T03:46:21.564Z",
+  "updatedAt": "2026-12-04T03:46:25.331Z",
   "problems": [
     {
       "frontendId": "19",
@@ -83,7 +83,7 @@
           "filename": "0024-swap-nodes-in-pairs.java",
           "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
           "sha": "1dac6d7f66586f6c58b67c44c88dba438c7163e8",
-          "lastSyncedAt": "2026-12-04T03:40:19.736Z"
+          "lastSyncedAt": "2026-12-04T03:46:25.331Z"
         }
       ]
     },
