@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T03:38:39.703Z",
+  "updatedAt": "2026-12-04T03:38:45.602Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "4de3ed54b77ddfc7f51efac86a38ff785cce4104",
           "lastSyncedAt": "2026-12-04T03:34:33.775Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1721",
+      "title": "Swapping Nodes in a Linked List",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "problemName": "1721-swapping-nodes-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "folderPath": "1721-swapping-nodes-in-a-linked-list/",
+      "readmePath": "1721-swapping-nodes-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1721-swapping-nodes-in-a-linked-list.java",
+          "path": "1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
+          "sha": "89613f519474dd784127cc0831b00ac069adf1b9",
+          "lastSyncedAt": "2026-12-04T03:38:45.602Z"
         }
       ]
     }
