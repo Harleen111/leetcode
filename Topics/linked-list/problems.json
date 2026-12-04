@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T03:40:46.230Z",
+  "updatedAt": "2026-12-04T03:40:53.221Z",
   "problems": [
     {
       "frontendId": "19",
@@ -204,6 +204,26 @@
           "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "845e3c61f6cebd3c1b13ee546237adac0db0a2cd",
           "lastSyncedAt": "2026-12-04T03:39:24.229Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "237",
+      "title": "Delete Node in a Linked List",
+      "slug": "delete-node-in-a-linked-list",
+      "problemName": "0237-delete-node-in-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+      "folderPath": "0237-delete-node-in-a-linked-list/",
+      "readmePath": "0237-delete-node-in-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0237-delete-node-in-a-linked-list.java",
+          "path": "0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
+          "sha": "4f32f4c656146d0f790c40251fcd91c11bdb9713",
+          "lastSyncedAt": "2026-12-04T03:40:53.221Z"
         }
       ]
     },
