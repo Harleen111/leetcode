@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T03:35:15.913Z",
+  "updatedAt": "2026-12-04T03:35:27.073Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.java",
           "sha": "cd06691453d494256ab7e44366484937f759dc86",
           "lastSyncedAt": "2026-12-04T03:34:54.808Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0037-sudoku-solver.java",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.java",
+          "sha": "a486f1d2d544491c2a717ee5e8a8d477f6aa54b1",
+          "lastSyncedAt": "2026-12-04T03:35:27.073Z"
         }
       ]
     },
