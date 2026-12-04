@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T03:41:36.744Z",
+  "updatedAt": "2026-12-04T03:41:45.362Z",
   "problems": [
+    {
+      "frontendId": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "problemName": "0001-two-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+      "folderPath": "0001-two-sum/",
+      "readmePath": "0001-two-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0001-two-sum.java",
+          "path": "0001-two-sum/0001-two-sum.java",
+          "sha": "1a322de4e1402e64c251e7cc0a37830c063f7d27",
+          "lastSyncedAt": "2026-12-04T03:41:45.362Z"
+        }
+      ]
+    },
     {
       "frontendId": "11",
       "title": "Container With Most Water",
