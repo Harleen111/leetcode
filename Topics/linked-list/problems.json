@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T03:45:11.898Z",
+  "updatedAt": "2026-12-04T03:45:20.080Z",
   "problems": [
     {
       "frontendId": "19",
@@ -23,7 +23,7 @@
           "filename": "0019-remove-nth-node-from-end-of-list.java",
           "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "3605605c024646a2a601214651973a3d286adff1",
-          "lastSyncedAt": "2026-12-04T03:38:39.703Z"
+          "lastSyncedAt": "2026-12-04T03:45:20.080Z"
         }
       ]
     },
