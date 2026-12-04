@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-04T03:38:58.117Z",
+  "updatedAt": "2026-12-04T03:45:32.324Z",
   "problems": [
     {
       "frontendId": "23",
@@ -23,7 +23,7 @@
           "filename": "0023-merge-k-sorted-lists.java",
           "path": "0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "dbe0fa0503dabd54e06940720fe67d31c60dc33a",
-          "lastSyncedAt": "2026-12-04T03:38:58.117Z"
+          "lastSyncedAt": "2026-12-04T03:45:32.324Z"
         }
       ]
     }
