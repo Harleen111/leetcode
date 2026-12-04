@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-04T03:42:59.292Z",
+  "updatedAt": "2026-12-04T03:43:06.645Z",
   "problems": [
     {
       "frontendId": "100",
@@ -23,7 +23,7 @@
           "filename": "0100-same-tree.java",
           "path": "0100-same-tree/0100-same-tree.java",
           "sha": "08b14a10fd12817e9031365821308b4862125a97",
-          "lastSyncedAt": "2026-12-04T03:34:04.601Z"
+          "lastSyncedAt": "2026-12-04T03:43:06.645Z"
         }
       ]
     },
