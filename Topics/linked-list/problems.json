@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T03:45:54.200Z",
+  "updatedAt": "2026-12-04T03:46:02.993Z",
   "problems": [
     {
       "frontendId": "19",
@@ -263,7 +263,7 @@
           "filename": "0382-linked-list-random-node.java",
           "path": "0382-linked-list-random-node/0382-linked-list-random-node.java",
           "sha": "3539e49792a3c09dd8bdbc3ab5ac9503513f1f00",
-          "lastSyncedAt": "2026-12-04T03:39:47.810Z"
+          "lastSyncedAt": "2026-12-04T03:46:02.993Z"
         }
       ]
     },
