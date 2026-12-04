@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-04T03:39:35.699Z",
+  "updatedAt": "2026-12-04T03:39:47.810Z",
   "problems": [
     {
       "frontendId": "19",
@@ -124,6 +124,26 @@
           "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "845e3c61f6cebd3c1b13ee546237adac0db0a2cd",
           "lastSyncedAt": "2026-12-04T03:39:24.229Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "382",
+      "title": "Linked List Random Node",
+      "slug": "linked-list-random-node",
+      "problemName": "0382-linked-list-random-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-random-node/",
+      "folderPath": "0382-linked-list-random-node/",
+      "readmePath": "0382-linked-list-random-node/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0382-linked-list-random-node.java",
+          "path": "0382-linked-list-random-node/0382-linked-list-random-node.java",
+          "sha": "3539e49792a3c09dd8bdbc3ab5ac9503513f1f00",
+          "lastSyncedAt": "2026-12-04T03:39:47.810Z"
         }
       ]
     },
