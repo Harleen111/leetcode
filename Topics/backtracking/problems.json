@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-04T03:43:53.195Z",
+  "updatedAt": "2026-12-04T03:44:07.079Z",
   "problems": [
     {
       "frontendId": "17",
@@ -43,7 +43,7 @@
           "filename": "0022-generate-parentheses.java",
           "path": "0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "58beb1bf72ebd335274799343542c8cf91980b27",
-          "lastSyncedAt": "2026-12-04T03:35:48.269Z"
+          "lastSyncedAt": "2026-12-04T03:44:07.079Z"
         }
       ]
     },
