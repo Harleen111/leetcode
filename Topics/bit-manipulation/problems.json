@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-04T03:36:20.453Z",
+  "updatedAt": "2026-12-04T03:42:04.287Z",
   "problems": [
     {
       "frontendId": "78",
@@ -44,6 +44,26 @@
           "path": "0090-subsets-ii/0090-subsets-ii.java",
           "sha": "a587837a085bdefd8b3c49c216aa0c25284c3e6c",
           "lastSyncedAt": "2026-12-04T03:35:15.913Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2351",
+      "title": "First Letter to Appear Twice",
+      "slug": "first-letter-to-appear-twice",
+      "problemName": "2351-first-letter-to-appear-twice",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+      "folderPath": "2351-first-letter-to-appear-twice/",
+      "readmePath": "2351-first-letter-to-appear-twice/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2351-first-letter-to-appear-twice.cpp",
+          "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.cpp",
+          "sha": "29186a4fba6273e6df904f51ab98944e98b6bc07",
+          "lastSyncedAt": "2026-12-04T03:42:04.287Z"
         }
       ]
     }
