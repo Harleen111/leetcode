@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-04T03:40:12.798Z",
+  "updatedAt": "2026-12-04T03:40:19.736Z",
   "problems": [
     {
       "frontendId": "21",
@@ -24,6 +24,26 @@
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "4835ef777a90e30e75e2e8943a6c6eb799ecda90",
           "lastSyncedAt": "2026-12-04T03:39:17.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "problemName": "0024-swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "folderPath": "0024-swap-nodes-in-pairs/",
+      "readmePath": "0024-swap-nodes-in-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0024-swap-nodes-in-pairs.java",
+          "path": "0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+          "sha": "1dac6d7f66586f6c58b67c44c88dba438c7163e8",
+          "lastSyncedAt": "2026-12-04T03:40:19.736Z"
         }
       ]
     },
