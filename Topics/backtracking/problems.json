@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-04T03:46:47.446Z",
+  "updatedAt": "2026-12-04T03:46:53.592Z",
   "problems": [
     {
       "frontendId": "17",
@@ -83,7 +83,7 @@
           "filename": "0039-combination-sum.java",
           "path": "0039-combination-sum/0039-combination-sum.java",
           "sha": "cc16cd10cb3a58541be48c9144cfcdd26df833ed",
-          "lastSyncedAt": "2026-12-04T03:41:06.775Z"
+          "lastSyncedAt": "2026-12-04T03:46:53.592Z"
         }
       ]
     },
