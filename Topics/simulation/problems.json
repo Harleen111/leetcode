@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-04T03:37:45.515Z",
+  "problems": [
+    {
+      "frontendId": "2181",
+      "title": "Merge Nodes in Between Zeros",
+      "slug": "merge-nodes-in-between-zeros",
+      "problemName": "2181-merge-nodes-in-between-zeros",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
+      "folderPath": "2181-merge-nodes-in-between-zeros/",
+      "readmePath": "2181-merge-nodes-in-between-zeros/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2181-merge-nodes-in-between-zeros.java",
+          "path": "2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java",
+          "sha": "dcd8784772e0f3698f4f5c457b1745be1a50e426",
+          "lastSyncedAt": "2026-12-04T03:37:45.515Z"
+        }
+      ]
+    }
+  ]
+}
